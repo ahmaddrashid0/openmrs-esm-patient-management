@@ -179,7 +179,7 @@ const mockOpenmrsConfig: RegistrationConfig = {
       defaultUnknownGivenName: 'UNKNOWN',
       defaultUnknownFamilyName: 'UNKNOWN',
       displayReverseFieldOrder: false,
-      displayCapturePhoto: true,
+      displayCapturePhoto: false,
     },
     gender: [
       {

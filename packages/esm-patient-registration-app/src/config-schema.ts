@@ -270,7 +270,7 @@ export const esmPatientRegistrationSchema = {
       },
       displayCapturePhoto: {
         _type: Type.Boolean,
-        _default: true,
+        _default: false,
         _description: 'Whether to display capture patient photo slot on name field',
       },
       displayReverseFieldOrder: {
