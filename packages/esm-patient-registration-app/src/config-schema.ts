@@ -255,7 +255,7 @@ export const esmPatientRegistrationSchema = {
       },
       allowUnidentifiedPatients: {
         _type: Type.Boolean,
-        _default: true,
+        _default: false,
         _description: 'Whether to allow registering unidentified patients.',
       },
       defaultUnknownGivenName: {

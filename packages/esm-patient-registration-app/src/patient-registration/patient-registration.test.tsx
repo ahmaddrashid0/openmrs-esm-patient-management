@@ -175,7 +175,7 @@ const mockOpenmrsConfig: RegistrationConfig = {
     },
     name: {
       displayMiddleName: true,
-      allowUnidentifiedPatients: true,
+      allowUnidentifiedPatients: false,
       defaultUnknownGivenName: 'UNKNOWN',
       defaultUnknownFamilyName: 'UNKNOWN',
       displayReverseFieldOrder: false,
@@ -543,7 +543,7 @@ describe('Updating an existing patient record', () => {
         name: /^female$/i,
       }),
     ).not.toBeChecked();
-    expect(screen.getAllByRole('tab', { name: /yes/i })).toHaveLength(2);
+    expect(screen.getAllByRole('tab', { name: /yes/i })).toHaveLength(1);
 
     await user.click(screen.getByRole('button', { name: /update patient/i }));
 
